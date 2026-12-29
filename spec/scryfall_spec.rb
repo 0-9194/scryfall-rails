@@ -29,6 +29,14 @@ describe Scryfall::Cards do
       expect(resp['total_cards']).to eql(1)
       expect(resp['data'][0]['id']).to eql(@card_id)
     end
+
+    it 'should get a given page of a search' do
+      first = Scryfall::Cards.search 'set:znr'
+      second = Scryfall::Cards.search 'set:znr', page: 2
+
+      expect(second['object']).to eql('list')
+      expect(second['data'][0]['id']).not_to eql(first['data'][0]['id'])
+    end
   end
 
   describe 'Cards By IDs' do
