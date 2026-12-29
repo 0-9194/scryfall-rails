@@ -13,7 +13,7 @@ Gem::Specification.new do |s|
                    'lib/scryfall/version.rb',
                    'lib/scryfall/errors.rb',
                    'lib/scryfall/api.rb',
-                   'lib/scryfall/base.rb'
+                   'lib/scryfall/base.rb',
                    'lib/scryfall/catalog.rb']
   s.extra_rdoc_files = ['README.md']
   s.homepage = 'https://github.com/jlcarruda/scryfall-rails'
