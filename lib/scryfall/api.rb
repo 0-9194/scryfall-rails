@@ -6,6 +6,7 @@ module Scryfall
     require 'ostruct'
     require 'json'
     require 'scryfall/error_handler'
+    require 'scryfall/version'
     require 'resolv-replace'
 
     def initialize(url = 'https://api.scryfall.com')
